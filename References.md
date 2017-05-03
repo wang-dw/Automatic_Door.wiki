@@ -22,4 +22,6 @@
 
 * https://www.arduino.cc/en/Reference/attachInterrupt
 
+# Locking State
 
+* https://www.arduino.cc/en/Tutorial/StateChangeDetection
