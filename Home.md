@@ -1,7 +1,7 @@
 Welcome to the Automatic_Door wiki!
 # Introduction
 
-[Video Demo](https://youtu.be/TQqBGuSrVks)
+[[**Video Demo**](https://youtu.be/TQqBGuSrVks)]
 
 ![](https://github.com/wang-dw/Automatic_Door/blob/master/Media/Final_pic.jpg)
 
